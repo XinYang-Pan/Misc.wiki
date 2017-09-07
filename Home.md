@@ -7,5 +7,5 @@
 1. Multiple - https://cloud.smartdraw.com/
 
 # Tech
-1. Front End Tech - https://github.com/XinYang-Pan/Misc/wiki/Front-End-Tech
-1. Git - https://github.com/XinYang-Pan/Misc/wiki/Git
+1. [Front End Tech](https://github.com/XinYang-Pan/Misc/wiki/Front-End-Tech)
+1. [Git](https://github.com/XinYang-Pan/Misc/wiki/Git)
