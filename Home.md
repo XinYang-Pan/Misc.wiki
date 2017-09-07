@@ -12,4 +12,5 @@
 1. [微信](https://github.com/XinYang-Pan/Misc/wiki/%E5%BE%AE%E4%BF%A1)
 
 # Other
-1. [Accounting](http://www.principlesofaccounting.com/chapter-1/)
+1. [Accounting - principlesofaccounting](http://www.principlesofaccounting.com/chapter-1/)
+1. [Accounting - accountingcoach](https://www.accountingcoach.com/chart-of-accounts/outline)
