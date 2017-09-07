@@ -8,7 +8,6 @@
 
 1. [Git Submodule使用完整教程](http://www.kafeitu.me/git/2012/03/27/git-submodule.html)
 1. [Difference between HEAD / Working Tree / Index in Git](https://stackoverflow.com/questions/3689838/difference-between-head-working-tree-index-in-git)
-1. 
 
 # Best Practice
 1. A successful Git branching model - http://nvie.com/posts/a-successful-git-branching-model/
