@@ -14,6 +14,7 @@
 1. Refactor
    - rename field - getter setter
    - rename Class - var names
+1. toString Style
 
 ## Solution for organized imports
 
