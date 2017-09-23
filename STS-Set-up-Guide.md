@@ -15,7 +15,7 @@
    - rename field - getter setter
    - rename Class - var names
 
-# Solution for organized imports
+## Solution for organized imports
 
 here is how you can fix that issue:
 
