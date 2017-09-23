@@ -14,3 +14,13 @@
 1. Refactor
    - rename field - getter setter
    - rename Class - var names
+
+# Solution for organized imports
+
+here is how you can fix that issue:
+
+go to the Preferences -> General -> Keys
+press Filters... and de-select Filter uncategorized commands
+look for the command Go To Symbol in File and select that
+press unbind and Apply and Close
+Then you get the organize imports keyboard shortcut back
