@@ -2,6 +2,7 @@
 1. http://www.streamlineicons.com/index-testimonials.html
 1. https://www.iconfinder.com/
 1. [UI中国](http://www.iconfans.org/)
+1. http://www.iconfont.cn/
 
 # Fonts
 1. http://fontawesome.io/
