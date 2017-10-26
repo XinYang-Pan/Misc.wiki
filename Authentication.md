@@ -19,3 +19,4 @@
 * [wiki - JSON Web Token](https://en.wikipedia.org/wiki/JSON_Web_Token)
 * [Token based vs. Cookie based](https://auth0.com/blog/angularjs-authentication-with-cookies-vs-token/)
 * [auth0](https://auth0.com/)
+* [理解OAuth 2.0](http://www.ruanyifeng.com/blog/2014/05/oauth_2_0.html)
