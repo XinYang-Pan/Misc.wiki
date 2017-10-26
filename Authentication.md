@@ -1,0 +1,16 @@
+# Authentication
+* session based
+* token based
+  * Authentication Info Only. i.e. Basic Authentication
+  * Authentication Info and Other Info(userId etc). i.e. JWT Authentication
+## points
+* Nginx
+* Spring Security
+* OAuth
+## points
+* session - userinfo in app server, JSESSIONID in COOKIE
+* token - userinfo in cache server, X-AUTH-TOKEN should be in each request and response
+* JWT - userinfo in signed token, JWT should be in each request and response*
+`*1 for response, at least when userinfo is changed, response should have the new token`
+## Articles
+* [How to Make a Stateless (Session-less) Authentication With Springauthenticatio](https://dzone.com/articles/how-to-make-a-stateless-session-less-authenticatio)
