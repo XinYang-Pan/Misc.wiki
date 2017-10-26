@@ -15,3 +15,7 @@
 `for response, at least when userinfo is changed, response should have the new token`
 ## Articles
 * [How to Make a Stateless (Session-less) Authentication With Springauthenticatio](https://dzone.com/articles/how-to-make-a-stateless-session-less-authenticatio)
+* [什么是 JWT -- JSON WEB TOKEN](http://www.jianshu.com/p/576dbf44b2ae)
+* [wiki - JSON Web Token](https://en.wikipedia.org/wiki/JSON_Web_Token)
+* [Token based vs. Cookie based](https://auth0.com/blog/angularjs-authentication-with-cookies-vs-token/)
+* [auth0](https://auth0.com/)
