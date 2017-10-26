@@ -7,7 +7,7 @@
 * Nginx
 * Spring Security
 * OAuth
-## points
+## compare
 * session - userinfo in app server, JSESSIONID in COOKIE
 * token - userinfo in cache server, X-AUTH-TOKEN should be in each request and response*
 * JWT - userinfo in signed token, JWT should be in each request and response*
