@@ -22,6 +22,14 @@ vi /etc/profile.d/maven.sh
 
 ```
 yum install nginx
+service nginx start
 ```
 * [Install Jenkins]()
+
+```
+wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat-stable/jenkins.repo
+rpm --import http://pkg.jenkins-ci.org/redhat-stable/jenkins-ci.org.key
+yum install jenkins
+service jenkins start
+```
 * [Install Mysql]()
