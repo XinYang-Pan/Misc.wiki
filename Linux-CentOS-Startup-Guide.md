@@ -1,0 +1,21 @@
+* [Install JDK](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-centos-and-fedora#install-oracle-java-8)
+
+```
+cd ~
+wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F; oraclelicense=accept-securebackup-cookie" "http://download.oracle.com/otn-pub/java/jdk/8u151-b12/e758a0de34e24606bca991d704f6dcbf/jdk-8u151-linux-x64.rpm"
+yum localinstall jdk-8u151-linux-x64.rpm
+```
+* [Install Maven]()
+
+```
+cd ~
+wget http://supergsego.com/apache/maven/maven-3/3.5.2/binaries/apache-maven-3.5.2-bin.tar.gz
+tar -zxvf apache-maven-3.5.2-bin.tar.gz -C /opt/
+vi /etc/profile.d/maven.sh
+ export M2_HOME=/opt/apache-maven-3.5.2
+ export M2=$M2_HOME/bin
+ PATH=$M2:$PATH
+```
+* [Install Jenkins]()
+* [Install Mysql]()
+* [Install Nginx]()
