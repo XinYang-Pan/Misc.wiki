@@ -16,6 +16,10 @@ vi /etc/profile.d/maven.sh
  export M2=$M2_HOME/bin
  PATH=$M2:$PATH
 ```
+* [Install Nginx]()
+
+```
+yum install nginx
+```
 * [Install Jenkins]()
 * [Install Mysql]()
-* [Install Nginx]()
