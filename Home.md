@@ -1,6 +1,7 @@
 # Guides
 1. [STS Set up Guide](https://github.com/XinYang-Pan/Misc/wiki/STS-Set-up-Guide)
 1. [Central Maven Repo Upload](https://github.com/XinYang-Pan/Misc/wiki/Central-Maven-Repo-Upload)
+1. [Linux CentOS Setup Guide](https://github.com/XinYang-Pan/Misc/wiki/Linux-CentOS-Setup-Guide)
 
 # Online Diagram Tools
 1. Sequence - https://www.websequencediagrams.com/
