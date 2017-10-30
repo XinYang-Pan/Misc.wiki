@@ -24,12 +24,14 @@ vi /etc/profile.d/maven.sh
 yum install nginx
 service nginx start
 ```
-* [Install Jenkins]()
+* [Install Jenkins](https://www.vultr.com/docs/how-to-install-jenkins-on-centos-7)
 
 ```
 wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat-stable/jenkins.repo
 rpm --import http://pkg.jenkins-ci.org/redhat-stable/jenkins-ci.org.key
 yum install jenkins
+config jenkins from web, "Configure System" -> "Jenkins Location"
+/etc/sysconfig/jenkins add JENKINS_ARGS=" -- prefix=/jenkins"
 service jenkins start
 ```
 * [Install Mysql]()
