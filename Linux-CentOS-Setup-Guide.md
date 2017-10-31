@@ -34,4 +34,8 @@ config jenkins from web, "Configure System" -> "Jenkins Location"
 /etc/sysconfig/jenkins add JENKINS_ARGS=" -- prefix=/jenkins"
 service jenkins start
 ```
-* [Install Mysql]()
+* [Install Mysql/MariaDB]()
+
+```
+GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'password';
+```
