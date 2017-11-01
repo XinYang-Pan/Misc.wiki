@@ -44,3 +44,14 @@ GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'password';
 ```
 yum install git
 ```
+* [server]
+
+```
+mkdir /app
+chmod 777 /app
+
+mkdir /appdev
+chmod 777 /appdev
+
+add app-shell jenkins job
+```
