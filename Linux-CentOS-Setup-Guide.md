@@ -39,3 +39,8 @@ service jenkins start
 ```
 GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'password';
 ```
+* [Git]()
+
+```
+yum install git
+```
