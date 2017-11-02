@@ -25,6 +25,11 @@ PATH=$M2:$PATH
 yum install nginx
 service nginx start
 ```
+* [Git]()
+
+```
+yum install git
+```
 * [Install Jenkins](https://www.vultr.com/docs/how-to-install-jenkins-on-centos-7)
 
 ```
@@ -39,11 +44,6 @@ config jenkins from web, "Configure System" -> "Jenkins Location"
 
 ```
 GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'password';
-```
-* [Git]()
-
-```
-yum install git
 ```
 * [server]
 
