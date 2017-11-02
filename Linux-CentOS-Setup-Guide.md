@@ -40,9 +40,15 @@ service jenkins start
 config jenkins from web, "Configure System" -> "Jenkins Location"
 /etc/sysconfig/jenkins add JENKINS_ARGS="--prefix=/jenkins"
 ```
-* [Install Mysql/MariaDB]()
+* [Install Mysql](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-centos-7)
 
 ```
+wget https://dev.mysql.com/get/mysql57-community-release-el7-11.noarch.rpm
+```
+* [Install MariaDB](https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-centos-7)
+
+```
+yum install mariadb-server
 GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'password';
 ```
 * [server]
