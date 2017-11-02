@@ -38,7 +38,7 @@ rpm --import http://pkg.jenkins-ci.org/redhat-stable/jenkins-ci.org.key
 yum install jenkins
 service jenkins start
 config jenkins from web, "Configure System" -> "Jenkins Location"
-/etc/sysconfig/jenkins add JENKINS_ARGS=" -- prefix=/jenkins"
+/etc/sysconfig/jenkins add JENKINS_ARGS="--prefix=/jenkins"
 ```
 * [Install Mysql/MariaDB]()
 
