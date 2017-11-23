@@ -70,4 +70,6 @@ mkdir /appdev
 chmod 777 /appdev
 
 add app-shell jenkins job
+adduser stickfit
+vi /etc/passwd # change stickfit to nologin
 ```
