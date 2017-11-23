@@ -1,7 +1,9 @@
 * [Update CentOS](https://www.centos.org/docs/5/html/yum/sn-updating-your-system.html)
 
 ```
+rpm --query centos-release
 yum update
+rpm --query centos-release
 ```
 * [Install JDK](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-centos-and-fedora#install-oracle-java-8)
 
