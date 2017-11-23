@@ -43,9 +43,9 @@ yum install git
 wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat-stable/jenkins.repo
 rpm --import http://pkg.jenkins-ci.org/redhat-stable/jenkins-ci.org.key
 yum install jenkins
+/etc/sysconfig/jenkins add JENKINS_ARGS="--prefix=/jenkins"
 service jenkins start
 config jenkins from web, "Configure System" -> "Jenkins Location"
-/etc/sysconfig/jenkins add JENKINS_ARGS="--prefix=/jenkins"
 ```
 * [Install Mysql](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-centos-7)
 
