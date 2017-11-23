@@ -25,6 +25,8 @@ export M2_HOME=/opt/apache-maven-3.5.2
 export M2=$M2_HOME/bin
 PATH=$M2:$PATH
 ---
+visudo # change wheel to NOPASS
+usermod -aG wheel jenkins # add jenkins to group wheel 
 ```
 * [Install Nginx]()
 
