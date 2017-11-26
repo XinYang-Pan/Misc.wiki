@@ -73,3 +73,10 @@ add app-shell jenkins job
 adduser stickfit
 vi /etc/passwd # change stickfit to nologin
 ```
+* [Hugo](https://gohugo.io/getting-started/quick-start/)
+
+```
+wget -O /etc/yum.repos.d/daftaupe-hugo-epel-7.repo https://copr.fedorainfracloud.org/coprs/daftaupe/hugo/repo/epel-7/daftaupe-hugo-epel-7.repo
+yum install hugo
+nohup hugo server --port=1313 --baseUrl=panxinyang.cn --appendPort=false --buildDrafts &
+```
