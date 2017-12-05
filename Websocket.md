@@ -4,3 +4,4 @@
 * [Java 微服务实践 - Spring Boot 系列（十三）WebSocket](https://segmentfault.com/l/1500000009971764?r=bPPWin) - 付费
 * [Intro to WebSockets with Spring](http://www.baeldung.com/websockets-spring)
 * [Building a chat application with Spring Boot and WebSocket](https://www.callicoder.com/spring-boot-websocket-chat-example/)
+* [Spring Docs - WebSocket Support](https://docs.spring.io/spring/docs/4.0.1.RELEASE/spring-framework-reference/html/websocket.html)
