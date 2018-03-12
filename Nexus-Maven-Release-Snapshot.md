@@ -1,0 +1,9 @@
+## Install nexus
+ * [中文](https://www.linuxidc.com/Linux/2016-08/134617.htm)
+ * [English](https://drmanalo.github.io/blog/2017/installing-nexus-centos7.html)
+ * test url - wget http://47.94.229.236:8081/nexus/
+
+## Maven Release-Snapshot
+ * [Maven之setting.xml配置文件详解](http://blog.csdn.net/moshenglv/article/details/52027125)
+ * [快照与发布，RELEASE与SNAPSHOT](http://blog.csdn.net/wangb_java/article/details/66000956)
+ * [maven scm 配置git](http://blog.csdn.net/u012076316/article/details/52174313)
