@@ -1,4 +1,4 @@
-## Install nexus
+## Install Nexus
  * [中文](https://www.linuxidc.com/Linux/2016-08/134617.htm)
  * [English](https://drmanalo.github.io/blog/2017/installing-nexus-centos7.html)
  * test url - wget http://47.94.229.236:8081/nexus/
