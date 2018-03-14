@@ -8,3 +8,13 @@
  * [Maven之setting.xml配置文件详解](http://blog.csdn.net/moshenglv/article/details/52027125)
  * [快照与发布，RELEASE与SNAPSHOT](http://blog.csdn.net/wangb_java/article/details/66000956)
  * [maven scm 配置git](http://blog.csdn.net/u012076316/article/details/52174313)
+
+## Jenkins Config
+ * [Maven Release Plug-in Plug-in](http://wiki.jenkins-ci.org/display/JENKINS/M2+Release+Plugin)
+ * maven repo - /var/lib/jenkins/.m2/
+ * git user name email - Configure System -> Git plugin
+ * ERROR FIX: git error ref HEAD is not a symbolic ref
+
+```
+Job Config -> git -> Additional Behaviours -> Check out to specific local branch -> Branch name: master
+```
