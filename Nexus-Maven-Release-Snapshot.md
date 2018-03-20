@@ -18,3 +18,6 @@
 ```
 Job Config -> git -> Additional Behaviours -> Check out to specific local branch -> Branch name: master
 ```
+
+## Others
+ * [git flow with release]https://bitbucket.org/atlassian/jgit-flow/wiki/Home
