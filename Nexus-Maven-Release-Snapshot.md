@@ -21,3 +21,24 @@ Job Config -> git -> Additional Behaviours -> Check out to specific local branch
 
 ## Others
  * [git flow with release]https://bitbucket.org/atlassian/jgit-flow/wiki/Home
+
+### maven release and git flow mix use
+
+ * maven release prepare and perform on master, then merge master to develop.
+ * git flow 0.1.0
+ * maven release tag v0.1.0
+
+step by step
+
+ 1. git flow init. develop br
+ 1. some commits
+ 1. start release. release br
+ 1. commits during testing
+ 1. finish release. tag [0.1.0], develop br
+ 1. checkout master. master br
+ 1. mvn prepare. push master, tag [v0.1.0], master br
+ 1. mvn perform. release to nexus, master br
+ 1. checkout develop. develop br
+ 1. merge master. develop br
+ 1. git push. develop br
+
