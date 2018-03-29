@@ -15,6 +15,7 @@
 1. Refactor
    - rename field - getter setter
    - rename Class - var names
+   - rename package - sub package
 1. toString Style
 
 ## Solution for organized imports
