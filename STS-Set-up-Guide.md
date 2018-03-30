@@ -15,7 +15,7 @@
    - rename Class - var names
    - rename package - sub package
 1. toString Style
-1. Font - Preference -> Appearance -> Colors and Fonts -> Basic -> Text Font -> Courier New. [Ref](https://blog.csdn.net/myliveisend/article/details/44751423)
+1. [Font](https://blog.csdn.net/myliveisend/article/details/44751423) - Preference -> Appearance -> Colors and Fonts -> Basic -> Text Font -> Courier New
 
 ## plugins
  - Cucumber - https://cucumber.io/cucumber-eclipse/
