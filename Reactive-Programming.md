@@ -6,11 +6,11 @@
 
 ## Implementation
 
-* [Reactor] (https://projectreactor.io/)
-* [RxJava2] (http://reactivex.io/) [Github] (https://github.com/ReactiveX/RxJava)
+* [Reactor](https://projectreactor.io/)
+* [RxJava2](http://reactivex.io/) [Github] (https://github.com/ReactiveX/RxJava)
 
 RxJava2 has better performance; While Reactor has better integration with Spring.
 
 ## Others
-* [Websockets] (http://www.baeldung.com/spring-5-reactive-websockets)
-* [Websockets] (https://spring.io/blog/2017/09/27/spring-tips-reactive-websockets-with-spring-framework-5)
+* [Websockets](http://www.baeldung.com/spring-5-reactive-websockets)
+* [Websockets](https://spring.io/blog/2017/09/27/spring-tips-reactive-websockets-with-spring-framework-5)
