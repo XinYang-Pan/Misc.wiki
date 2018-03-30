@@ -9,5 +9,4 @@
 * [Reactor] (https://projectreactor.io/)
 * [RxJava2] (http://reactivex.io/) [Github] (https://github.com/ReactiveX/RxJava)
 
-RxJava2 better performance.
-Reactor better integration with Spring.
+RxJava2 has better performance; While Reactor has better integration with Spring.
