@@ -10,13 +10,15 @@
    - line width -> 999
    - format comments -> unchecked
 1. UTF-8 - Preference -> General -> Workspace -> UTF-8
-1. Plugins
-   - Cucumber - https://cucumber.io/cucumber-eclipse/
 1. Refactor
    - rename field - getter setter
    - rename Class - var names
    - rename package - sub package
 1. toString Style
+1. Font - Preference -> Appearance -> Colors and Fonts -> Basic -> Text Font -> Courier New. [Ref](https://blog.csdn.net/myliveisend/article/details/44751423)
+
+## plugins
+ - Cucumber - https://cucumber.io/cucumber-eclipse/
 
 ## Solution for organized imports
 
