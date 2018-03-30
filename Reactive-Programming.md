@@ -12,4 +12,5 @@
 RxJava2 has better performance; While Reactor has better integration with Spring.
 
 ## Others
-* [Reactive Websockets] (http://www.baeldung.com/spring-5-reactive-websockets)
+* [Websockets] (http://www.baeldung.com/spring-5-reactive-websockets)
+* [Websockets] (https://spring.io/blog/2017/09/27/spring-tips-reactive-websockets-with-spring-framework-5)
