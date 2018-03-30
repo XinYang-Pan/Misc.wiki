@@ -15,6 +15,7 @@
    - rename Class - var names
    - rename package - sub package
 1. toString Style
+   - Limit number of items - 100
 1. [Font](https://blog.csdn.net/myliveisend/article/details/44751423) - Preference -> Appearance -> Colors and Fonts -> Basic -> Text Font -> Courier New
 
 ## plugins
