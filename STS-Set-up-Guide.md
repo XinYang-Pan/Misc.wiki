@@ -1,7 +1,11 @@
+https://spring.io/tools/sts/all
+
+Current Version: 3.9.3
+
 1. Package to hierarchy
 1. Project Sets
-1. Line Number
-1. Hot Key change
+1. Line Number (x)
+1. Hot Key change (x)
    - Ctrl+Space to Alt+/
    - Disband Ctrl+Space
 1. Change Code Formatter - Preference -> Java -> Code Style -> Formatter -> Import -> "SeanPan-eclipse-format.xml"
@@ -21,7 +25,7 @@
 ## plugins
  - Cucumber - https://cucumber.io/cucumber-eclipse/
 
-## Solution for organized imports
+## Solution for organized imports (x)
 
 here is how you can fix that issue:
 
