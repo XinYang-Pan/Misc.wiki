@@ -24,9 +24,6 @@ vi /etc/profile.d/maven.sh
 export M2_HOME=/opt/apache-maven-3.5.2
 export M2=$M2_HOME/bin
 PATH=$M2:$PATH
----
-visudo # change wheel to NOPASS
-usermod -aG wheel jenkins # add jenkins to group wheel 
 ```
 * [Install Nginx]()
 
@@ -48,6 +45,10 @@ yum install jenkins
 /etc/sysconfig/jenkins add JENKINS_ARGS="--prefix=/jenkins"
 service jenkins start
 config jenkins from web, "Configure System" -> "Jenkins Location"
+---
+visudo # change wheel to NOPASS
+usermod -aG wheel jenkins # add jenkins to group wheel 
+restart jenkins
 ```
 * [Install Mysql](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-centos-7)
 
