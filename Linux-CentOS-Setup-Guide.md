@@ -1,3 +1,10 @@
+* [change ssh port](https://sg.godaddy.com/zh/help/linux-ssh-7306)
+
+```
+vi /etc/ssh/sshd_config
+service sshd restart
+```
+
 * [Update CentOS](https://www.centos.org/docs/5/html/yum/sn-updating-your-system.html)
 
 ```
