@@ -54,6 +54,7 @@ config jenkins from web, "Configure System" -> "Jenkins Location"
 ---
 visudo # change wheel to NOPASS
 usermod -aG wheel jenkins # add jenkins to group wheel 
+---
 service jenkins start
 ```
 * [Install Mysql](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-centos-7)
