@@ -61,6 +61,16 @@ service jenkins start
 
 ```
 wget https://dev.mysql.com/get/mysql57-community-release-el7-11.noarch.rpm
+
+中文乱码解决 - 修改mysql配置文件/etc/my.cnf。
+
+[mysqld]
+character-set-server=utf8 
+[client]
+default-character-set=utf8 
+[mysql]
+default-character-set=utf8
+
 ```
 * [Install MariaDB](https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-centos-7)
 
