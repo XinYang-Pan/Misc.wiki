@@ -70,6 +70,12 @@ character-set-server=utf8
 default-character-set=utf8 
 [mysql]
 default-character-set=utf8
+-
+
+uninstall plugin validate_password;
+create database xxx;
+create user xxx;
+grant all on xxx.* to 'xxx'@'%' identified by 'xxx'; -- run in command line
 
 ```
 * [Install MariaDB](https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-centos-7)
