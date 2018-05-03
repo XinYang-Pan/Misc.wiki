@@ -2,6 +2,11 @@
 
 ```
 vi /etc/ssh/sshd_config
+---
+Port 
+ClientAliveInterval 30
+ClientAliveCountMax 86400
+---
 service sshd restart
 ```
 
