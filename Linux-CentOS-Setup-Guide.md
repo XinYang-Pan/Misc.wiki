@@ -1,6 +1,12 @@
 * [change ssh port](https://sg.godaddy.com/zh/help/linux-ssh-7306)
 
 ```
+CentOS 7
+wget -O /etc/yum.repos.d/CentOS-Base.repo http://mirrors.aliyun.com/repo/Centos-7.repo
+之后运行yum makecache生成缓存
+```
+
+```
 vi /etc/ssh/sshd_config
 ---
 Port 
