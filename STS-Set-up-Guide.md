@@ -23,7 +23,7 @@ Current Version: 3.9.3
 1. [Font](https://blog.csdn.net/myliveisend/article/details/44751423) - Preference -> Appearance -> Colors and Fonts -> Basic -> Text Font -> Courier New
 
 ## plugins
- - Cucumber - https://cucumber.io/cucumber-eclipse/
+ - Cucumber - https://cucumber.io/cucumber-eclipse/update-site
 
 ## Solution for organized imports (x)
 
