@@ -11,3 +11,6 @@ Repo URL - https://repo.maven.apache.org/maven2/
 
 # Snapshot 
 https://oss.sonatype.org/content/repositories/snapshots/
+
+## Articles
+* https://www.yegor256.com/2014/08/19/how-to-release-to-maven-central.html
