@@ -13,7 +13,7 @@
  * [Maven Release Plug-in Plug-in](http://wiki.jenkins-ci.org/display/JENKINS/M2+Release+Plugin)
  * maven repo - /var/lib/jenkins/.m2/
  * git user name email - Configure System -> Git plugin
- * ERROR FIX: git error ref HEAD is not a symbolic ref
+ * ERROR FIX: git error ref HEAD is not a symbolic ref - https://www.jeejava.com/jenkins-detecting-the-current-branch-failed-fatal-ref-head-is-not-a-symbolic-ref/
 
 ```
 Job Config -> git -> Additional Behaviours -> Check out to specific local branch -> Branch name: master
