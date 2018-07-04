@@ -45,3 +45,6 @@ step by step
  1. merge master. develop br
  1. git push. develop br
 
+## Open Issues
+ 1. gpg passphrase encoding or using default file
+ 1. seems like there were 2 uploads in wechat4j project
