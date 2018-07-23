@@ -23,7 +23,8 @@ Job Config -> git -> Additional Behaviours -> Check out to specific local branch
 
 
 ## Others
- * [git flow with release]https://bitbucket.org/atlassian/jgit-flow/wiki/Home
+ * [git flow with release](https://bitbucket.org/atlassian/jgit-flow/wiki/Home)
+ * [How to Release to Maven Central, in One Click](https://www.yegor256.com/2014/08/19/how-to-release-to-maven-central.html)
 
 ### maven release and git flow mix use
 
