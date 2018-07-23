@@ -13,7 +13,8 @@
 * JWT - userinfo in signed token, JWT should be in each request and response*
 ## OAuth2
 * [The Simplest Guide To OAuth 2.0](https://medium.com/@darutk/the-simplest-guide-to-oauth-2-0-8c71bd9a15bb)
-
+* [理解OAuth 2.0](http://www.ruanyifeng.com/blog/2014/05/oauth_2_0.html)
+* [Simple Single Sign-On with Spring Security OAuth2](http://www.baeldung.com/sso-spring-security-oauth2)
 
 `for response, at least when userinfo is changed, response should have the new token`
 ## Articles
@@ -22,4 +23,3 @@
 * [wiki - JSON Web Token](https://en.wikipedia.org/wiki/JSON_Web_Token)
 * [Token based vs. Cookie based](https://auth0.com/blog/angularjs-authentication-with-cookies-vs-token/)
 * [auth0](https://auth0.com/)
-* [理解OAuth 2.0](http://www.ruanyifeng.com/blog/2014/05/oauth_2_0.html)
