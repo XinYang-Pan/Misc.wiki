@@ -11,6 +11,9 @@
 * session - userinfo in app server, JSESSIONID in COOKIE
 * token - userinfo in cache server, X-AUTH-TOKEN should be in each request and response*
 * JWT - userinfo in signed token, JWT should be in each request and response*
+## OAuth2
+* [The Simplest Guide To OAuth 2.0](https://medium.com/@darutk/the-simplest-guide-to-oauth-2-0-8c71bd9a15bb)
+
 
 `for response, at least when userinfo is changed, response should have the new token`
 ## Articles
