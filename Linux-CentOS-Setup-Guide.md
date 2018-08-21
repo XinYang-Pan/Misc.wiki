@@ -61,8 +61,8 @@ yum install git
 wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat-stable/jenkins.repo
 rpm --import http://pkg.jenkins-ci.org/redhat-stable/jenkins-ci.org.key
 yum install jenkins
-/etc/sysconfig/jenkins add JENKINS_ARGS="--prefix=/jenkins"
-config jenkins from web, "Configure System" -> "Jenkins Location"
+/etc/sysconfig/jenkins add JENKINS_ARGS="--prefix=/jenkins" -- 如果需要配置web path
+config jenkins from web, "Configure System" -> "Jenkins Location" -- 如果需要配置web path
 ---
 visudo # change wheel to NOPASS
 usermod -aG wheel jenkins # add jenkins to group wheel 
