@@ -37,9 +37,10 @@ echo "export JAVA_HOME=/usr/java/default" > /etc/profile.d/java.sh
 cd ~
 wget http://apache.mirrors.tds.net/maven/maven-3/3.5.4/binaries/apache-maven-3.5.4-bin.tar.gz
 tar -zxvf apache-maven-3.5.4-bin.tar.gz -C /opt/
+mv /opt/apache-maven-3.5.4/ /opt/maven
 vi /etc/profile.d/maven.sh
 ---
-export M2_HOME=/opt/apache-maven-3.5.4
+export M2_HOME=/opt/maven
 export M2=$M2_HOME/bin
 PATH=$M2:$PATH
 ```
