@@ -69,6 +69,17 @@ usermod -aG wheel jenkins # add jenkins to group wheel
 ---
 service jenkins start
 ```
+
+config jenkins
+no password clone
+```
+su -s /bin/bash - jenkins # change to jenkins
+ssh-keygen -r rsa 
+# 添加pub key到git 服务器上
+git clone git@xxx.com:xxx/xxx.git # 测试
+
+```
+
 * [Install Mysql](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-centos-7)
 
 ```
