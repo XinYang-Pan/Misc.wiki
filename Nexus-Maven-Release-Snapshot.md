@@ -18,7 +18,7 @@
 ```
 Job Config -> git -> Additional Behaviours -> Check out to specific local branch -> Branch name: master
 ```
- * su -s /bin/bash jenkins
+ * su -s /bin/bash - jenkins
  * ssh key to github (cmd git first to add github rsa to .ssh/known_hosts file)
 
 
