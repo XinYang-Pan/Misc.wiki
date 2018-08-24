@@ -8,6 +8,8 @@
  * [Maven之setting.xml配置文件详解](http://blog.csdn.net/moshenglv/article/details/52027125)
  * [快照与发布，RELEASE与SNAPSHOT](http://blog.csdn.net/wangb_java/article/details/66000956)
  * [maven scm 配置git](http://blog.csdn.net/u012076316/article/details/52174313)
+ * [maven配置多仓库镜像](https://blog.csdn.net/haohaizijhz/article/details/72841489)
+
 
 ## Jenkins Config
  * [Maven Release Plug-in Plug-in](http://wiki.jenkins-ci.org/display/JENKINS/M2+Release+Plugin)
