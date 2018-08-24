@@ -127,3 +127,20 @@ wget -O /etc/yum.repos.d/daftaupe-hugo-epel-7.repo https://copr.fedorainfracloud
 yum install hugo
 nohup hugo server --port=1313 --baseUrl=panxinyang.cn --appendPort=false --buildDrafts &
 ```
+
+* docker
+
+```
+yum install docker
+
+service docker start
+chkconfig docker on
+
+vi /etc/docker/daemon.json
+{
+  "registry-mirrors": ["https://dhq9bx4f.mirror.aliyuncs.com"]
+}
+
+systemctl daemon-reload
+systemctl restart docker
+```
