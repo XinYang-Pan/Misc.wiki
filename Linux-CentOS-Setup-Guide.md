@@ -144,3 +144,9 @@ vi /etc/docker/daemon.json
 systemctl daemon-reload
 systemctl restart docker
 ```
+
+* nexus docker
+
+```
+# 把central maven 从public里剔除
+```
