@@ -1,4 +1,4 @@
-https://spring.io/tools/sts/all
+https://spring.io/tools/
 
 Current Version: 4.0.0
 
