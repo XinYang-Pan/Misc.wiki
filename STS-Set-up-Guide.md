@@ -1,13 +1,10 @@
 https://spring.io/tools/sts/all
 
-Current Version: 3.9.3
+Current Version: 4.0.0
 
+1. lombok
 1. Package to hierarchy
 1. Project Sets
-1. Line Number (x)
-1. Hot Key change (x)
-   - Ctrl+Space to Alt+/
-   - Disband Ctrl+Space
 1. Change Code Formatter - Preference -> Java -> Code Style -> Formatter -> Import -> "SeanPan-eclipse-format.xml"
 1. Add Templates - Preferences -> Java -> Editor -> Templates -> "SeanPan-eclipse-code-template.xml"
 1. Change Xml Format - Preferences -> XML -> Xml Files -> Editor
@@ -24,13 +21,3 @@ Current Version: 3.9.3
 
 ## plugins
  - Cucumber - https://cucumber.io/cucumber-eclipse/update-site
-
-## Solution for organized imports (x)
-
-here is how you can fix that issue:
-
-go to the Preferences -> General -> Keys
-press Filters... and de-select Filter uncategorized commands
-look for the command Go To Symbol in File and select that
-press unbind and Apply and Close
-Then you get the organize imports keyboard shortcut back
