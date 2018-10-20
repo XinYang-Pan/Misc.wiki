@@ -21,3 +21,4 @@ Current Version: 4.0.0
 
 ## plugins
  - Cucumber - https://cucumber.io/cucumber-eclipse/update-site
+ - SQL Development Tools
